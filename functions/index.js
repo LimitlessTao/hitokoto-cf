@@ -207,7 +207,7 @@ function buildBrowserPage(response) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>明域｜一言</title>
+    <title>优雅的猫｜一言随机</title>
     <link rel="icon" href="https://www.xming.cloud/assets/xming.ico">
 </head>
 <body>
